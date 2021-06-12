@@ -7,7 +7,7 @@
     "node": "14.11.0"
   },
   "scripts": {
-    "start": "node index.js",
+    "start": "node init && node index.js",
     "watch": "nodemon index.js"
   },
   "dependencies": {
