@@ -7,13 +7,13 @@
     "node": "14.11.0"
   },
   "scripts": {
-    "start": "node index.js",
+    "start": "node init && node index.js",
     "watch": "nodemon index.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
-    "express": "^4.17.1",
+    "express": "^4.17.3",
     "express-async-errors": "^3.1.1",
     "joi": "^17.4.0",
     "joi-objectid": "^3.0.1",
