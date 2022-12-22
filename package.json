@@ -7,7 +7,7 @@
     "node": "14.11.0"
   },
   "scripts": {
-    "start": "node index.js",
+    "start": "node init && node index.js",
     "watch": "nodemon index.js"
   },
   "dependencies": {
@@ -17,7 +17,7 @@
     "express-async-errors": "^3.1.1",
     "joi": "^17.4.0",
     "joi-objectid": "^3.0.1",
-    "jsonwebtoken": "^8.5.1",
+    "jsonwebtoken": "^9.0.0",
     "md5": "^2.3.0",
     "mongodb": "^3.6.5",
     "mongoose": "^5.12.1"
